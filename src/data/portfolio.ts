@@ -71,9 +71,9 @@ export const PROFILE = {
   githubUrl: 'https://github.com/vishalj07',
   linkedinUrl: 'https://www.linkedin.com/in/vishalj-placeholder',
   linkedinIsPlaceholder: true,
-  resumePath: '/Vishal_J_Resume.pdf',
-  heroPhoto: '/images/vishal-hero.jpg',
-  aboutPhoto: '/images/vishal-about.jpg',
+  resumePath: `${import.meta.env.BASE_URL}Vishal_J_Resume.pdf`,
+  heroPhoto: `${import.meta.env.BASE_URL}images/vishal-hero.jpg`,
+  aboutPhoto: `${import.meta.env.BASE_URL}images/vishal-about.jpg`,
   languages: ['English', 'Tamil'],
   aboutParagraphs: [
     'I am a motivated AI/ML Engineer and Full Stack Developer pursuing a B.E. in Artificial Intelligence & Machine Learning at DMI College of Engineering, Chennai (2023–2027).',
