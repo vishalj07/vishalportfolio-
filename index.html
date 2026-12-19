@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vishal J — AI/ML Engineer &amp; Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Vishal J, an AI/ML Engineer & Full Stack Developer pursuing B.E. in Artificial Intelligence & Machine Learning at DMI College of Engineering, Chennai, India."
+    />
+    <meta
+      name="keywords"
+      content="Vishal J, AI/ML Engineer, Full Stack Developer, Machine Learning, Deep Learning, NLP, Generative AI, PyTorch, OpenCV, React, TypeScript, DMI College of Engineering, Chennai"
+    />
+    <meta name="author" content="Vishal J" />
+    <meta name="theme-color" content="#0B0F17" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Vishal J — AI/ML Engineer & Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="AI/ML Engineer & Full Stack Developer building intelligent applications with Python, PyTorch, Generative AI, NLP, and React."
+    />
+    <meta property="og:image" content="/images/vishal-hero.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Vishal J — AI/ML Engineer & Full Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="AI/ML Engineer & Full Stack Developer based in Chennai, India."
+    />
+    <meta name="twitter:image" content="/images/vishal-hero.jpg" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply stored theme before paint to prevent flash -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('vishal-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'light' || saved === 'dark' ? saved : prefersDark ? 'dark' : 'dark';
+          document.documentElement.classList.toggle('dark', theme === 'dark');
+          document.documentElement.classList.toggle('light', theme === 'light');
+          var metaTheme = document.querySelector('meta[name="theme-color"]');
+          if (metaTheme) {
+            metaTheme.setAttribute('content', theme === 'dark' ? '#0B0F17' : '#F8FAFC');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
